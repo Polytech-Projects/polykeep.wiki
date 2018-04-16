@@ -2,7 +2,7 @@
 
 **[Suivi du projet](https://github.com/Polytech-Projects/polykeep/projects/1)**
 
-## Règles du git
+## Régles du git
 1. On ne commit/push rien sur la branche master.
 2. Tout est fait sur la branch dev.
 3. Une fois une version abouti (fonctionnalités prévus OK), une pull request vers master est créée.
