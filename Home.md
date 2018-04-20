@@ -1,3 +1,8 @@
+# Framework / API utilisés
+* [Java Spring](https://spring.io/)
+* [Iconic (icons)](https://useiconic.com/)
+* [AngularJS](https://angularjs.org/)
+
 # Procédure de développement
 
 **[Suivi du projet](https://github.com/Polytech-Projects/polykeep/projects/1)**
